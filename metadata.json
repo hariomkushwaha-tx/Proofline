@@ -1,0 +1,6 @@
+{
+  "name": "Proofline",
+  "description": "Multimodal digital-threat forensics, live web verification, multilingual family alerts, and interactive defense drills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
